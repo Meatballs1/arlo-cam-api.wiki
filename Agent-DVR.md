@@ -1,4 +1,4 @@
-Live streaming and recording works.
+Live streaming and recording works. This uses FFMPEG to record by default so ensure that UDP from the DVR -> Camera is blocked. VLC may work better  - but also seemed to use more CPU?
 
 * Add Device
   * Video Source
@@ -10,7 +10,6 @@ Live streaming and recording works.
       * Change Buffer to 3000 
       * Change RTSP Mode to UDP
       * Change Prefer TCP to Off
-  * Click on Advanced and change width to 0
   * Recommend a Max Framerate of ~15-20
 
 
