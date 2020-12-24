@@ -8,9 +8,9 @@ Edit the camera:
 * Click on the ... by Source Type IP Camera
 * Leave a Live URL only, dont set a Recording URL because the Arlo's (Pro 2s at least) doesn't support two streams.
 * Click on Video Source > FFMPEG
-** Change Buffer to 3000
-** Change RTSP Mode to UDP
-** Change Prefer TCP to Off
+  * Change Buffer to 3000 
+  * Change RTSP Mode to UDP
+  * Change Prefer TCP to Off
 * Click on Advanced and change width to 0
 * Recommend a Max Framerate of ~15-20
 
