@@ -12,5 +12,7 @@ Live streaming and recording works. This uses FFMPEG to record by default so ens
       * Change Prefer TCP to Off
   * Recommend a Max Framerate of ~15-20
 
+![Agent DVR ](https://user-images.githubusercontent.com/1854557/103288063-f448a880-49db-11eb-9539-1e0b4ae0644f.png)
+
 
 
